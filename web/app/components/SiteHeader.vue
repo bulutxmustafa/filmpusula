@@ -12,9 +12,9 @@ const otherCode = computed<'tr' | 'en'>(() => (locale.value === 'tr' ? 'en' : 't
 <template>
   <header class="sticky top-0 z-40 border-b backdrop-blur-xl" style="border-color: rgb(255 255 255 / 7%); background: rgb(5 12 30 / 94%)">
     <div class="container-page flex h-[64px] items-center gap-3 sm:h-[68px] sm:gap-6">
-      <NuxtLink :to="localePath('/')" class="flex items-center gap-2.5" aria-label="FilmPusula">
+      <NuxtLink :to="localePath('/')" class="flex items-center gap-2.5" aria-label="Film Pusula">
         <LogoMark :size="32" class="shrink-0" />
-        <span class="word">Film<span class="gold">Pusula</span></span>
+        <span class="word">Film <span class="gold">Pusula</span></span>
       </NuxtLink>
       <nav class="hidden items-center gap-6 text-[15px] font-medium lg:flex" :aria-label="$t('nav.main')">
         <NuxtLink :to="localePath('/')" class="nav-link">{{ $t('nav.discover') }}</NuxtLink>

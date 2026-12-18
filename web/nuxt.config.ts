@@ -24,7 +24,7 @@ export default defineNuxtConfig({
       ],
       meta: [
         { name: 'theme-color', content: '#070d1a' },
-        { name: 'application-name', content: 'FilmPusula' },
+        { name: 'application-name', content: 'Film Pusula' },
         { name: 'google-site-verification', content: '7pSt2B5Q3CerwgQoKqLy2BH1HquQtl-qcuKdOTlUZEI' },
       ],
     },

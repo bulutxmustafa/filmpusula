@@ -5,7 +5,7 @@ const router = useRouter()
 const { login, register } = useAuth()
 
 useHead({ meta: [{ name: 'robots', content: 'noindex, follow' }] })
-useSeoMeta({ title: () => `${t('auth.title')} | FilmPusula` })
+useSeoMeta({ title: () => `${t('auth.title')} | Film Pusula` })
 
 const mode = ref<'login' | 'register'>('login')
 const email = ref('')

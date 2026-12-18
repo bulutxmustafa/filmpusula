@@ -1,10 +1,10 @@
 {
   "site": {
-    "name": "FilmPusula",
+    "name": "Film Pusula",
     "subtitle": "Movie Recommendations and Discovery Platform",
     "tagline": "Movie recommendations and discovery platform. If you can't decide what to watch, you're in the right place.",
-    "homeTitle": "FilmPusula {'|'} Movie Recommendations and Discovery Platform",
-    "homeDescription": "Can't decide what to watch? Describe the movie or series you feel like in your own words and FilmPusula finds recommendations for you. Curated collections and upcoming releases are here too."
+    "homeTitle": "Film Pusula {'|'} Movie Recommendations and Discovery Platform",
+    "homeDescription": "Can't decide what to watch? Describe the movie or series you feel like in your own words and Film Pusula finds recommendations for you. Curated collections and upcoming releases are here too."
   },
   "nav": {
     "main": "Main navigation",
@@ -77,7 +77,7 @@
   },
   "collections": {
     "title": "Collections",
-    "metaTitle": "Movie and Series Collections {'|'} FilmPusula",
+    "metaTitle": "Movie and Series Collections {'|'} Film Pusula",
     "metaDescription": "Movie and series collections made by mood: never boring, immersive, snack-sized watches and more.",
     "lead": "Lists made by mood, with spoiler-free reasons.",
     "filterAll": "All",
@@ -89,7 +89,7 @@
   },
   "upcoming": {
     "title": "Upcoming releases",
-    "metaTitle": "Upcoming Movies and Series {'|'} FilmPusula",
+    "metaTitle": "Upcoming Movies and Series {'|'} Film Pusula",
     "metaDescription": "Movies hitting theatres and series starting soon, sorted by date.",
     "lead": "Sorted by release date (Turkey dates first). Undated titles come last.",
     "groups": {
@@ -157,7 +157,7 @@
   },
   "lucky": {
     "title": "Lucky Pick",
-    "metaTitle": "Lucky Pick: what should I watch tonight? {'|'} FilmPusula",
+    "metaTitle": "Lucky Pick: what should I watch tonight? {'|'} Film Pusula",
     "metaDescription": "Can't decide? Pick a collection and we choose a random movie or series for you.",
     "lead": "Deciding is tiring. Pick a collection, spin the wheel and let tonight be decided!",
     "from": "Collection",
@@ -190,7 +190,7 @@
   },
   "guides": {
     "title": "Film and series lists",
-    "metaTitle": "Film and Series Lists: Best Films, Series and Picks {'|'} FilmPusula",
+    "metaTitle": "Film and Series Lists: Best Films, Series and Picks {'|'} Film Pusula",
     "metaDescription": "The best thriller, comedy, horror, science fiction and drama films; crime and comedy series; up-to-date picks for when you don't know what to watch tonight.",
     "lead": "Ready answers to the most searched questions: the highest-rated films and series by genre and mood.",
     "home": "Home",

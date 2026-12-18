@@ -32,7 +32,7 @@ const { data: films, pending } = await useFetch<{ results: TitleItem[] }>(`${bas
 
 const description = computed(() => (person.value?.biography || '').slice(0, 160))
 useSeoMeta({
-  title: () => `${person.value?.name} | FilmPusula`,
+  title: () => `${person.value?.name} | Film Pusula`,
   description: () => description.value,
   ogTitle: () => person.value?.name,
   ogDescription: () => description.value,

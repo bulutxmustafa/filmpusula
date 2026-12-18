@@ -1,10 +1,10 @@
 {
   "site": {
-    "name": "FilmPusula",
+    "name": "Film Pusula",
     "subtitle": "Film Önerileri ve Keşif Platformu",
     "tagline": "Film Önerileri ve Keşif Platformu. Ne izleyeceğine karar veremiyorsan doğru yerdesin.",
-    "homeTitle": "FilmPusula {'|'} Film Önerileri ve Keşif Platformu",
-    "homeDescription": "Ne izleyeceğine karar veremiyorsan doğru yerdesin. Aradığın filmi ya da diziyi kendi cümlenle anlat; FilmPusula sana film ve dizi önerileri bulsun. Hazır koleksiyonlar ve yakında çıkacak yapımlar da burada."
+    "homeTitle": "Film Pusula {'|'} Film Önerileri ve Keşif Platformu",
+    "homeDescription": "Ne izleyeceğine karar veremiyorsan doğru yerdesin. Aradığın filmi ya da diziyi kendi cümlenle anlat; Film Pusula sana film ve dizi önerileri bulsun. Hazır koleksiyonlar ve yakında çıkacak yapımlar da burada."
   },
   "nav": {
     "main": "Ana gezinme",
@@ -77,7 +77,7 @@
   },
   "collections": {
     "title": "Koleksiyonlar",
-    "metaTitle": "Film ve Dizi Koleksiyonları {'|'} FilmPusula",
+    "metaTitle": "Film ve Dizi Koleksiyonları {'|'} Film Pusula",
     "metaDescription": "Ruh haline göre hazırlanmış film ve dizi koleksiyonları: sıkmayanlar, içine çekenler, atıştırmalık izlemeler ve daha fazlası.",
     "lead": "Ruh haline göre hazırlanmış, spoiler içermeyen gerekçelerle sunulan listeler.",
     "filterAll": "Hepsi",
@@ -89,7 +89,7 @@
   },
   "upcoming": {
     "title": "Yakında çıkacaklar",
-    "metaTitle": "Yakında Çıkacak Filmler ve Diziler {'|'} FilmPusula",
+    "metaTitle": "Yakında Çıkacak Filmler ve Diziler {'|'} Film Pusula",
     "metaDescription": "Türkiye'de yakında vizyona girecek filmler ve yeni başlayacak diziler, tarihe göre sıralı.",
     "lead": "Türkiye vizyon tarihlerine göre sıralanır. Tarihi belli olmayanlar en altta.",
     "groups": {
@@ -157,7 +157,7 @@
   },
   "lucky": {
     "title": "Şans Seçici",
-    "metaTitle": "Şans Seçici: Bu akşam ne izlesem? {'|'} FilmPusula",
+    "metaTitle": "Şans Seçici: Bu akşam ne izlesem? {'|'} Film Pusula",
     "metaDescription": "Karar veremiyor musun? Bir koleksiyon seç, biz sana rastgele bir film ya da dizi seçelim.",
     "lead": "Karar vermek yorucu. Bir koleksiyon seç, çarkı çevir, bu akşamın filmi belli olsun!",
     "from": "Koleksiyon",
@@ -190,7 +190,7 @@
   },
   "guides": {
     "title": "Film ve dizi listeleri",
-    "metaTitle": "Film ve Dizi Listeleri: En İyi Filmler, Diziler ve Öneriler {'|'} FilmPusula",
+    "metaTitle": "Film ve Dizi Listeleri: En İyi Filmler, Diziler ve Öneriler {'|'} Film Pusula",
     "metaDescription": "En iyi gerilim, komedi, korku, bilim kurgu ve dram filmleri; suç ve komedi dizileri; bu akşam ne izlesem diyenler için güncel listeler.",
     "lead": "En çok aranan sorulara hazır cevaplar: türe ve ruh haline göre, izleyici puanı en yüksek film ve diziler.",
     "home": "Ana sayfa",
