@@ -55,7 +55,6 @@ export default defineNuxtConfig({
     '/*/title/**': swr(86400),
     '/*/person/**': swr(86400),
     '/*/search': { ssr: false },
-    '/*/account': { ssr: false },
   },
   typescript: { strict: true },
 })

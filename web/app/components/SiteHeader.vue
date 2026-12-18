@@ -2,10 +2,6 @@
 const localePath = useLocalePath()
 const { locale } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
-const { me, ready, refresh } = useAuth()
-onMounted(() => {
-  if (!ready.value) refresh()
-})
 const otherCode = computed<'tr' | 'en'>(() => (locale.value === 'tr' ? 'en' : 'tr'))
 </script>
 
@@ -28,9 +24,6 @@ const otherCode = computed<'tr' | 'en'>(() => (locale.value === 'tr' ? 'en' : 't
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
         </NuxtLink>
         <a :href="switchLocalePath(otherCode)" class="pill uppercase" :hreflang="otherCode" :aria-label="$t('nav.language')">{{ otherCode }}</a>
-        <NuxtLink :to="localePath(me ? '/account' : '/login')" class="cta">
-          {{ me ? $t('auth.account') : $t('auth.login') }}
-        </NuxtLink>
       </div>
     </div>
     <nav class="container-page flex gap-5 overflow-x-auto pb-3 text-sm font-medium lg:hidden" :aria-label="$t('nav.main')">
@@ -99,7 +92,6 @@ const otherCode = computed<'tr' | 'en'>(() => (locale.value === 'tr' ? 'en' : 't
   transition: border-color var(--dur), background var(--dur);
 }
 .icon-btn {
-  display: none;
   padding: 0;
 }
 .icon-btn:hover,
@@ -107,32 +99,9 @@ const otherCode = computed<'tr' | 'en'>(() => (locale.value === 'tr' ? 'en' : 't
   border-color: var(--gold);
   background: rgb(242 192 102 / 8%);
 }
-.cta {
-  display: inline-flex;
-  align-items: center;
-  min-height: 40px;
-  padding: 0 14px;
-  border-radius: 999px;
-  background: var(--gold);
-  color: var(--accent-ink);
-  font-size: 14px;
-  font-weight: 700;
-  white-space: nowrap;
-  transition: transform var(--dur) var(--spring), filter var(--dur);
-}
 @media (min-width: 640px) {
-  .icon-btn {
-    display: inline-flex;
-  }
   .word {
     font-size: 1.45rem;
   }
-  .cta {
-    padding: 0 20px;
-  }
-}
-.cta:hover {
-  transform: translateY(-1px);
-  filter: brightness(1.06);
 }
 </style>
