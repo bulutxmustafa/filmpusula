@@ -23,7 +23,7 @@ const others = computed(() => (all.value?.guides ?? []).filter((g) => g.slug !==
 const title = computed(() => data.value?.guide.title ?? '')
 const intro = computed(() => data.value?.guide.intro ?? '')
 useSeoMeta({
-  title: () => (title.value ? `${title.value} | FilmPusula` : 'FilmPusula'),
+  title: () => (title.value ? `${title.value} | Film Pusula` : 'Film Pusula'),
   description: () => intro.value,
   ogTitle: () => title.value,
   ogDescription: () => intro.value,

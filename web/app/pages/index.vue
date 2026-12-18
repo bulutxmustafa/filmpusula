@@ -11,7 +11,7 @@ useSeoMeta({
   ogTitle: () => t('site.homeTitle'),
   ogDescription: () => t('site.homeDescription'),
   ogType: 'website',
-  ogSiteName: 'FilmPusula',
+  ogSiteName: 'Film Pusula',
 })
 useHead({
   script: [
@@ -20,8 +20,8 @@ useHead({
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'FilmPusula',
-        alternateName: 'FilmPusula Film Önerileri ve Keşif Platformu',
+        name: 'Film Pusula',
+        alternateName: ['FilmPusula', 'Film Pusula Film Önerileri ve Keşif Platformu'],
         url: config.public.siteUrl,
       }),
     },
